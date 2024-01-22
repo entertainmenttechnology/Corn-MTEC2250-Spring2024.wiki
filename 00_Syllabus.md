@@ -13,7 +13,7 @@ When: Fridays 10:00 AM - 1:20 PM
 Location: On-Campus in Voorhees V-225  
 Modality: Fully In-Person  
 Professor: Josh Corn  
-Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2025](https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2024)  
+Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2024](https://github.com/entertainmenttechnology/Corn-MTEC2250-Spring2024)  
 Slack: [https://mtec2250-sp24-f.slack.com/](https://mtec2250-sp24-f.slack.com/)  
 Email: [joshua.corn65@citytech.cuny.edu](mailto:joshua.corn65@citytech.cuny.edu)  
 Office hours: Fridays 2-3PM + by appointment 
