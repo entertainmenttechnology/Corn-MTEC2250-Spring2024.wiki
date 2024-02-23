@@ -203,6 +203,7 @@ TOPIC
 LAB
 
 * Fusion 360 demonstration
+* CNC demonstration
 
 WEEKLY ASSIGNMENT  
 
@@ -220,7 +221,6 @@ LAB
 
 * 3D printing lab visit  
 * Fusion 360 lab
-* Midterm introduction
 
 WEEKLY ASSIGNMENT  
 
@@ -231,7 +231,8 @@ WEEKLY ASSIGNMENT
 TOPIC  
 
 * Project management  
-* Attachment methods deep-dive (adhesives, mechanical, welding, etc.)  
+* Attachment methods deep-dive (adhesives, mechanical, welding, etc.)
+* Midterm proposal feedback  
 
 LAB  
 
@@ -246,7 +247,6 @@ TOPIC
 
 * Working with wood  
 * Shop tool introduction  
-* Final project overview 
 
 LAB
 
@@ -259,14 +259,6 @@ WEEKLY ASSIGNMENT
 **WEEK 9: F 03/22**  
 TOPIC  
 * Midterm Project Critiques
-
-* Final project concept 
-
-**(NO CLASS ON 03/29)**
-
-**WEEK 10: F 04/05**  
-TOPIC  
-
 * Electronics basics  
 * Printed circuit board (PCB) design  
 * Integrating PCBs into physical objects  
@@ -280,7 +272,10 @@ WEEKLY ASSIGNMENT
 
 * PCB design assignment  
 
-**WEEK 11: F 04/12**  
+
+**(NO CLASS ON 03/29)**
+
+**WEEK 10: F 04/05**  
 TOPIC  
 
 * Manufacturing techniques  
@@ -288,27 +283,41 @@ TOPIC
 
 LAB
 
-* Molds and casting lab  
-* Final project concept review
+* Molds and casting lab 
 
-WEEKLY ASSIGNMENT  
+ WEEKLY ASSIGNMENT  
 
-* Chipboard prototype of final project  
+* Moldmaking 
 
-**WEEK 12: F 04/19**  
+
+**WEEK 11: F 04/12**  
 TOPIC  
 
+* Final project concept 
 * Making things move  
 * Mechanical movements (cams, gears, ratchets)  
 
 LAB
 
 * Mechanical movement lab
-* Final project work
 
 WEEKLY ASSIGNMENT  
 
-* Work on final projects  
+* Final project proposal
+
+
+**WEEK 12: F 04/19**  
+TOPIC  
+* Final project concept review
+* Soldering
+
+LAB
+
+* Soldering PCBs  
+
+WEEKLY ASSIGNMENT
+
+* Chipboard prototype of final project  
 
 **(NO CLASS ON 04/26)**
 
@@ -320,7 +329,6 @@ TOPIC
 
 LAB
 
-* Soldering PCBs  
 * Final project work  
 
 WEEKLY ASSIGNMENT  
