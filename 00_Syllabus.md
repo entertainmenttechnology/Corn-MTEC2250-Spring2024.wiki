@@ -198,8 +198,7 @@ TOPIC
 
 * CNC fabrication techniques  
 * Fusion 360 for CNC design  
-* Tolerances  
-* Midterm project introduction  
+* Tolerances   
 
 LAB
 
@@ -208,23 +207,25 @@ LAB
 WEEKLY ASSIGNMENT  
 
 * Fusion 360 tutorials
-* Develop midterm project concept  
+* Decorative CNC panel 
 
 **WEEK 6: F 03/01**  
 TOPIC  
 
 * 3D printing techniques  
 * 3D design in Fusion 360  
+* Midterm project introduction 
 
 LAB
 
 * 3D printing lab visit  
 * Fusion 360 lab
-* Midterm work  
+* Midterm introduction
 
 WEEKLY ASSIGNMENT  
 
 * 3D design assignment  
+* Midterm proposal
 
 **WEEK 7: F 03/08**  
 TOPIC  
@@ -243,20 +244,21 @@ WEEKLY ASSIGNMENT
 **WEEK 8: F 03/15**  
 TOPIC 
 
-* Midterm Project Critiques
-
-**WEEK 9: F 03/22**  
-TOPIC  
-
 * Working with wood  
 * Shop tool introduction  
-* Final project overview  
+* Final project overview 
 
 LAB
 
 * Wood shop training  
 
 WEEKLY ASSIGNMENT  
+
+* Wood shop assignment
+
+**WEEK 9: F 03/22**  
+TOPIC  
+* Midterm Project Critiques
 
 * Final project concept 
 
