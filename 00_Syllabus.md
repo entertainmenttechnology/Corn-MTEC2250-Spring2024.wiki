@@ -254,7 +254,7 @@ LAB
 
 WEEKLY ASSIGNMENT  
 
-* Wood shop assignment
+* Midterm project work
 
 **WEEK 9: F 03/22**  
 TOPIC  
