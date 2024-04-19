@@ -287,8 +287,7 @@ LAB
 
  WEEKLY ASSIGNMENT  
 
-* Moldmaking 
-
+* Final project proposal
 
 **WEEK 11: F 04/12**  
 TOPIC  
@@ -303,7 +302,7 @@ LAB
 
 WEEKLY ASSIGNMENT  
 
-* Final project proposal
+* Final project - chipboard prototype
 
 
 **WEEK 12: F 04/19**  
