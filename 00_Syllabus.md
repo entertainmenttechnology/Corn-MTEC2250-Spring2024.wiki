@@ -309,26 +309,23 @@ WEEKLY ASSIGNMENT
 **WEEK 12: F 04/19**  
 TOPIC  
 * Final project concept review
-* Soldering
-
-LAB
-
-* Soldering PCBs  
+* Finishing your project  
+* Sanding, painting, staining  
 
 WEEKLY ASSIGNMENT
 
-* Chipboard prototype of final project  
+* Continue work on final project  
 
 **(NO CLASS ON 04/26)**
 
 **WEEK 13: F 05/03**  
 TOPIC  
 
-* Finishing your project  
-* Sanding, painting, staining  
+* Soldering
 
 LAB
 
+* Soldering PCBs 
 * Final project work  
 
 WEEKLY ASSIGNMENT  
